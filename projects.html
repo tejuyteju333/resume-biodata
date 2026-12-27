@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Projects | Tejaswini Y</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Shared header and navigation bar -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="index.html" class="site-brand">Tejaswini Y</a>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html" class="active">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="card">
+      <h1>Projects</h1>
+      <p>Click the button to see more about my project.</p>
+
+      <!-- Project 1 -->
+      <article class="card">
+        <h2>TransitX: Real-Time Bus Tracking and ETA System</h2>
+        <p><strong>Type:</strong> Team Project</p>
+        <p><strong>Technologies:</strong> HTML, CSS, JavaScript, Java, Spring Boot, MySQL, Leaflet.js, OpenStreetMap,
+          OSRM API, Geolocation API, REST APIs, Cloudflare Tunnel</p>
+        <p>A web application that helps college students follow their bus live, see its expected arrival time and know
+          the next stop.</p>
+
+        <button type="button" class="btn btn-secondary toggle-btn" data-target="projectDetails1"
+          data-show-text="Show Details" data-hide-text="Hide Details">
+          Show Details
+        </button>
+
+        <div id="projectDetails1" class="toggle-panel">
+          <h3>Key Features</h3>
+          <ul class="clean-list">
+            <li>Live GPS-based bus tracking on an interactive map</li>
+            <li>Estimated arrival time and next stop information</li>
+            <li>Route and bus stop management</li>
+            <li>Separate Admin, Driver and Student modules</li>
+            <li>Student registration and verification</li>
+            <li>Trip and location updates by drivers</li>
+          </ul>
+
+        </div>
+      </article>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tejaswini Y | Web Technology Lab Mini Project</p>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

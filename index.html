@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Tejaswini Y - Resume</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+  <!-- Shared header and navigation bar -->
+  <header class="site-header">
+    <nav class="nav-container" aria-label="Main Navigation">
+      <a href="index.html" class="site-brand">Tejaswini Y</a>
+      <button type="button" class="menu-toggle" aria-label="Toggle Menu">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero intro section -->
+    <section class="card hero">
+      <figure class="profile-figure">
+        <img src="images/profile.jpg" alt="Photo of Tejaswini Y" class="profile-img">
+      </figure>
+
+      <div class="hero-text">
+        <h1>Tejaswini Y</h1>
+        <p class="subtitle">B.E. [Branch], 5th Semester (Passing out 2028)</p>
+        <p>PES Institute of Technology and Management, Shivamogga</p>
+
+        <div class="btn-group">
+          <a href="about.html" class="btn">View Bio-data</a>
+          <a href="projects.html" class="btn btn-secondary">View Projects</a>
+          <button type="button" class="btn btn-secondary toggle-btn" data-target="quickSummary"
+            data-show-text="Show Quick Summary" data-hide-text="Hide Quick Summary">
+            Show Quick Summary
+          </button>
+        </div>
+
+        <!-- Simple jQuery slideToggle section -->
+        <div id="quickSummary" class="toggle-panel">
+          <h3>Quick Summary</h3>
+          <ul class="clean-list">
+            <li><strong>Name:</strong> Tejaswini Y</li>
+            <li><strong>College:</strong> PES Institute of Technology and Management, Shivamogga</li>
+            <li><strong>Course:</strong> B.E. [Branch], 5th Semester</li>
+            <li><strong>Expected Graduation:</strong> 2028</li>
+            <li><strong>Career Goal:</strong> Seeking a challenging role in the IT industry where I can use my software
+              development and problem-solving skills, contribute to meaningful projects and grow professionally.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick navigation cards -->
+    <section class="card">
+      <h2>Explore My Resume</h2>
+      <div class="card-grid">
+        <article class="grid-item">
+          <h3>About &amp; Bio-data</h3>
+          <p>Personal details, hobbies, languages, and profile summary.</p>
+          <a href="about.html">Go to About &rarr;</a>
+        </article>
+        <article class="grid-item">
+          <h3>Education</h3>
+          <p>Academic background from school to B.E. in a clear table.</p>
+          <a href="education.html">Go to Education &rarr;</a>
+        </article>
+        <article class="grid-item">
+          <h3>Skills &amp; Projects</h3>
+          <p>Technical skills, coursework strengths, and academic projects.</p>
+          <a href="skills.html">Skills</a> &bull; <a href="projects.html">Projects</a>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Tejaswini Y | Web Technology Lab Mini Project</p>
+  </footer>
+
+  <!-- jQuery CDN followed by external JS file -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>

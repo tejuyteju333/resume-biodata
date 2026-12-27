@@ -1,0 +1,414 @@
+/* External stylesheet for Resume & Bio-data Website */
+
+/* Reset and base styles */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  line-height: 1.6;
+  color: #1f2937;
+  background-color: #f5f7fa;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+a {
+  color: #2b6cb0;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Header and shared navigation bar */
+.site-header {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+}
+
+.nav-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 14px 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.site-brand {
+  color: #ffffff;
+  font-size: 1.25rem;
+  font-weight: 700;
+  letter-spacing: 0.3px;
+}
+
+.site-brand:hover {
+  text-decoration: none;
+}
+
+.menu-toggle {
+  display: none;
+  background-color: transparent;
+  border: 1px solid #cbd5e1;
+  color: #ffffff;
+  padding: 6px 12px;
+  font-size: 0.95rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 8px;
+}
+
+.nav-links a {
+  color: #e2e8f0;
+  padding: 7px 12px;
+  border-radius: 4px;
+  font-size: 0.95rem;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  background-color: #2b6cb0;
+  color: #ffffff;
+  text-decoration: none;
+}
+
+/* Main content wrapper */
+main {
+  flex: 1;
+  max-width: 1000px;
+  width: 100%;
+  margin: 28px auto;
+  padding: 0 20px;
+}
+
+/* Reusable white card */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  padding: 24px;
+  margin-bottom: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.05);
+}
+
+h1 {
+  color: #1e3a5f;
+  font-size: 1.85rem;
+  margin-bottom: 10px;
+}
+
+h2 {
+  color: #1e3a5f;
+  font-size: 1.3rem;
+  margin-bottom: 12px;
+  border-bottom: 2px solid #e2e8f0;
+  padding-bottom: 6px;
+}
+
+h3 {
+  color: #2b6cb0;
+  font-size: 1.08rem;
+  margin-bottom: 8px;
+}
+
+p {
+  margin-bottom: 12px;
+}
+
+/* Hero section on index.html */
+.hero {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+}
+
+.profile-figure {
+  text-align: center;
+  flex-shrink: 0;
+}
+
+.profile-img {
+  width: 165px;
+  height: 165px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 3px solid #1e3a5f;
+  display: block;
+}
+
+.profile-figure figcaption {
+  font-size: 0.85rem;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.hero-text {
+  flex: 1;
+}
+
+.subtitle {
+  font-size: 1.05rem;
+  color: #475569;
+  font-weight: 500;
+}
+
+.placeholder-note {
+  font-size: 0.88rem;
+  color: #64748b;
+  background-color: #f8fafc;
+  border-left: 3px solid #2b6cb0;
+  padding: 8px 12px;
+  border-radius: 4px;
+}
+
+/* Buttons */
+.btn-group {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 14px;
+}
+
+.btn {
+  display: inline-block;
+  padding: 9px 18px;
+  background-color: #1e3a5f;
+  color: #ffffff;
+  border: none;
+  border-radius: 5px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.btn:hover {
+  background-color: #2b6cb0;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  background-color: #e2e8f0;
+  color: #1e3a5f;
+}
+
+.btn-secondary:hover {
+  background-color: #cbd5e1;
+}
+
+/* Multi-column flexbox layout for cards */
+.card-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.grid-item {
+  flex: 1 1 280px;
+  background-color: #ffffff;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  padding: 20px;
+}
+
+/* Lists */
+.clean-list {
+  padding-left: 20px;
+  margin-bottom: 10px;
+}
+
+.clean-list li {
+  margin-bottom: 6px;
+}
+
+/* Tables (Education and Bio-data) */
+.table-wrapper {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+th,
+td {
+  border: 1px solid #cbd5e1;
+  padding: 11px 14px;
+  text-align: left;
+}
+
+thead th {
+  background-color: #1e3a5f;
+  color: #ffffff;
+  font-weight: 600;
+}
+
+tbody tr:nth-child(even) {
+  background-color: #f8fafc;
+}
+
+.bio-table th {
+  width: 32%;
+  background-color: #f1f5f9;
+  color: #1e3a5f;
+}
+
+/* Toggle box used with jQuery slideToggle */
+.toggle-panel {
+  display: none;
+  margin-top: 14px;
+  padding: 14px;
+  background-color: #f8fafc;
+  border: 1px solid #dbe2ea;
+  border-radius: 6px;
+}
+
+/* About page two-column flex layout */
+.about-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.about-main {
+  flex: 2;
+}
+
+.about-aside {
+  flex: 1;
+  background-color: #f8fafc;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  padding: 18px;
+}
+
+/* Contact form */
+.contact-layout {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.contact-form-box {
+  flex: 2;
+}
+
+.contact-info-box {
+  flex: 1;
+}
+
+.form-group {
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+  color: #1e3a5f;
+}
+
+.form-group input,
+.form-group textarea {
+  width: 100%;
+  padding: 9px 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 5px;
+  font-family: inherit;
+  font-size: 0.95rem;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: #2b6cb0;
+}
+
+.form-group input.invalid,
+.form-group textarea.invalid {
+  border-color: #dc2626;
+}
+
+.error-msg {
+  display: block;
+  color: #dc2626;
+  font-size: 0.85rem;
+  margin-top: 4px;
+  min-height: 16px;
+}
+
+.success-box {
+  display: none;
+  margin-top: 16px;
+  padding: 12px 16px;
+  background-color: #ecfdf5;
+  border: 1px solid #10b981;
+  color: #065f46;
+  border-radius: 5px;
+}
+
+/* Footer */
+.site-footer {
+  background-color: #1e3a5f;
+  color: #e2e8f0;
+  text-align: center;
+  padding: 16px 20px;
+  font-size: 0.9rem;
+  margin-top: auto;
+}
+
+/* Responsive styles using media queries */
+@media (min-width: 769px) {
+  .nav-links {
+    display: flex !important;
+  }
+}
+
+@media (max-width: 768px) {
+  .menu-toggle {
+    display: inline-block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    margin-top: 12px;
+    gap: 4px;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .nav-links a {
+    display: block;
+    padding: 9px 12px;
+  }
+
+  .hero,
+  .about-layout,
+  .contact-layout {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .profile-figure {
+    align-self: center;
+  }
+}
